@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Dr. Abha Mehra 💖</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9ecf, #ff4fa3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+}
+
+h1 {
+  font-size: 40px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px white; }
+  to { text-shadow: 0 0 30px #ffe6f2; }
+}
+
+.cake {
+  margin: 20px auto;
+  position: relative;
+  width: 200px;
+}
+
+.layer {
+  height: 50px;
+  background: #ff66b2;
+  border-radius: 10px;
+  margin: 5px 0;
+}
+
+.candle {
+  width: 10px;
+  height: 40px;
+  background: white;
+  margin: auto;
+  position: relative;
+  top: -10px;
+}
+
+.flame {
+  width: 15px;
+  height: 15px;
+  background: yellow;
+  border-radius: 50%;
+  position: absolute;
+  top: -15px;
+  left: -2px;
+  animation: flicker 0.3s infinite alternate;
+}
+
+@keyframes flicker {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(1.3); opacity: 0.7; }
+}
+
+button {
+  padding: 10px 20px;
+  background: white;
+  color: #ff4fa3;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  display: none;
+  margin-top: 20px;
+  font-size: 18px;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.hearts {
+  position: absolute;
+  font-size: 20px;
+  animation: float 5s linear infinite;
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-10vh); }
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/HappyBirthday.mid" type="audio/midi">
+</audio>
+
+<div class="container">
+  <h1>Happy Birthday Dr. Abha Mehra 💖</h1>
+
+  <div class="cake">
+    <div class="candle">
+      <div class="flame" id="flame"></div>
+    </div>
+    <div class="layer"></div>
+    <div class="layer"></div>
+  </div>
+
+  <button onclick="blowCandle()">Blow the Candles 🎂</button>
+
+  <div id="message">
+    <p>Happy Birthday 🎂💖</p>
+    <p>Happy Birthday to the most special person in my life 🌸✨</p>
+    <p>I hope your day is full of happiness and sweet surprises 🎁😊</p>
+    <p>You deserve all the joy in this world 🌍❤️</p>
+    <p>I love you so much ❤️</p>
+    <p>I love you so much 💕</p>
+    <p>I love you so much more than words can say ❤️</p>
+  </div>
+</div>
+
+<script>
+function blowCandle() {
+  document.getElementById("flame").style.display = "none";
+  document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
